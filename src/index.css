@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary: #f1f1fdd;
+    --shadow-3xl: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+@font-face {
+    font-family: morabba;
+    src: url(../public/Fonts/IrMorabba.ttf);
+}
+
+* {
+    font-family: morabba;
+}
+
+.btn-primary {
+    @apply bg-[#ffa88f] rounded-xl p-3 px-5 hover:bg-[#FF6F47] cursor-pointer transition-colors
+}
+
+.table-rows{
+    @apply grid gap-5 grid-cols-5 p-2
+}
